@@ -2,20 +2,102 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/Mason-Campaign-Overview-Since-Launch-10-29-26.html",
+      "destination": "/Mason-Campaign-Overview-Since-Launch-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Campaign-Overview-Since-Launch-10-29-26",
+      "destination": "/Mason-Campaign-Overview-Since-Launch-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Home-150-Campaign-Performance-Since-Launch-10-29-26.html",
+      "destination": "/Mason-Home-150-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Home-150-Campaign-Performance-Since-Launch-10-29-26",
+      "destination": "/Mason-Home-150-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Home-Campaign-Performance-Since-Launch-10-29-26.html",
+      "destination": "/Mason-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Home-Campaign-Performance-Since-Launch-10-29-26",
+      "destination": "/Mason-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Monthly-Sales-by-Source-10-29-26.html",
+      "destination": "/Mason-Monthly-Sales-by-Source-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Monthly-Sales-by-Source-10-29-26",
+      "destination": "/Mason-Monthly-Sales-by-Source-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Source-ZIP-Sales-10-29-26.html",
+      "destination": "/Mason-Source-ZIP-Sales-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Source-ZIP-Sales-10-29-26",
+      "destination": "/Mason-Source-ZIP-Sales-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Inbound-Call-Review-10-29-26.html",
+      "destination": "/Mason-Inbound-Call-Review-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-Inbound-Call-Review-10-29-26",
+      "destination": "/Mason-Inbound-Call-Review-11-12-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mason-ZIP-Sales-10-29-26.csv",
+      "destination": "/Mason-ZIP-Sales-11-12-26.csv",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]

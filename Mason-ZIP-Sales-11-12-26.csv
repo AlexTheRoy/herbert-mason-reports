@@ -1,25 +1,26 @@
 zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_status_files,quoted,sold,policies_sold,premium_sold,x_dated,quote_rate,sale_rate
-60617,IL,Cook,Chicago,30,28,2,0,5,3,3,4,5104,0,10.0%,10.0%
-60443,IL,Cook,Matteson,28,20,8,0,7,7,2,4,5715,1,25.0%,7.1%
-60619,IL,Cook,Chicago,41,40,1,0,7,4,2,2,3511,1,9.8%,4.9%
-60438,IL,Cook,Lansing,27,13,14,0,11,3,2,3,5566,3,11.1%,7.4%
+60617,IL,Cook,Chicago,31,29,2,0,5,3,3,4,5104,0,9.7%,9.7%
+60443,IL,Cook,Matteson,29,21,8,0,7,7,2,4,5715,1,24.1%,6.9%
+60619,IL,Cook,Chicago,43,42,1,0,7,4,2,2,3511,1,9.3%,4.7%
+60411,IL,Cook,Chicago Heights,41,24,17,0,10,4,2,2,2499,3,9.8%,4.9%
+60438,IL,Cook,Lansing,28,14,14,0,11,3,2,3,5566,3,10.7%,7.1%
 60805,IL,Cook,Evergreen Park,10,9,1,0,2,2,2,2,4082,0,20.0%,20.0%
-60628,IL,Cook,Chicago,50,50,0,0,8,7,1,1,2472,1,14.0%,2.0%
+60628,IL,Cook,Chicago,53,53,0,0,8,7,1,1,2472,1,13.2%,1.9%
 60417,IL,Will,Crete,17,12,5,0,5,4,1,2,2121,0,23.5%,5.9%
-60411,IL,Cook,Chicago Heights,40,23,17,0,9,3,1,1,1461,3,7.5%,2.5%
 60608,IL,Cook,Chicago,16,15,1,0,3,3,1,1,1409,0,18.8%,6.2%
-60477,IL,Cook,Tinley Park,8,8,0,0,3,3,1,3,4276,1,37.5%,12.5%
-60620,IL,Cook,Chicago,33,31,2,0,2,2,1,1,3335,0,6.1%,3.0%
-60643,IL,Cook,Chicago,23,23,0,0,2,2,1,1,1183,1,8.7%,4.3%
+60477,IL,Cook,Tinley Park,9,9,0,0,3,3,1,3,4276,1,33.3%,11.1%
+60620,IL,Cook,Chicago,34,32,2,0,2,2,1,1,3335,0,5.9%,2.9%
+60643,IL,Cook,Chicago,25,25,0,0,2,2,1,1,1183,1,8.0%,4.0%
 60629,IL,Cook,Chicago,11,11,0,0,2,2,1,2,1528,1,18.2%,9.1%
-60425,IL,Cook,Glenwood,6,6,0,0,2,2,1,1,1435,1,33.3%,16.7%
+60425,IL,Cook,Glenwood,7,7,0,0,2,2,1,1,1435,1,28.6%,14.3%
 60517,IL,DuPage,Woodridge,5,5,0,0,2,2,1,1,1508,0,40.0%,20.0%
-60459,IL,Cook,Burbank,18,16,2,0,2,1,1,1,1752,0,5.6%,5.6%
+60459,IL,Cook,Burbank,19,17,2,0,2,1,1,1,1752,0,5.3%,5.3%
 60403,IL,Will,Crest Hill,16,14,2,0,1,1,1,2,1731,0,6.2%,6.2%
 60527,IL,DuPage,Willowbrook,13,12,1,0,1,1,1,1,2824,0,7.7%,7.7%
 60406,IL,Cook,Blue Island,11,10,1,0,2,1,1,1,1379,0,9.1%,9.1%
+60644,IL,Cook,Chicago,11,11,0,0,1,1,1,1,813,0,9.1%,9.1%
 60637,IL,Cook,Chicago,9,8,1,0,1,1,1,1,2827,0,11.1%,11.1%
-60644,IL,Cook,Chicago,9,9,0,0,1,1,1,1,813,0,11.1%,11.1%
+60154,IL,Cook,Westchester,7,7,0,0,1,1,1,2,1332,0,14.3%,14.3%
 60622,IL,Cook,Chicago,5,5,0,0,1,1,1,2,1148,0,20.0%,20.0%
 60526,IL,Cook,La Grange,2,2,0,0,1,1,1,2,4459,0,50.0%,50.0%
 60067,IL,Cook,Palatine,1,1,0,0,1,1,1,2,1740,0,100.0%,100.0%
@@ -28,16 +29,16 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 60473,IL,Cook,South Holland,23,22,1,0,5,4,0,0,0,1,17.4%,0.0%
 60445,IL,Cook,Midlothian,12,12,0,0,4,4,0,0,0,1,33.3%,0.0%
 60827,IL,Cook,Riverdale,16,16,0,0,4,3,0,0,0,1,18.8%,0.0%
-60429,IL,Cook,Hazel Crest,26,18,8,0,5,2,0,0,0,1,7.7%,0.0%
+60429,IL,Cook,Hazel Crest,27,19,8,0,5,2,0,0,0,1,7.4%,0.0%
 60446,IL,Will,Romeoville,21,19,2,0,3,2,0,0,0,3,9.5%,0.0%
-60478,IL,Cook,Country Club Hills,19,15,3,1,2,2,0,0,0,1,10.5%,0.0%
+60478,IL,Cook,Country Club Hills,20,16,3,1,2,2,0,0,0,1,10.0%,0.0%
 60435,IL,Will,Joliet,13,13,0,0,2,2,0,0,0,1,15.4%,0.0%
 60475,IL,Cook,Steger,7,4,3,0,2,2,0,0,0,0,28.6%,0.0%
 60950,IL,Kankakee,Manteno,2,1,1,0,2,2,0,0,0,0,100.0%,0.0%
+60466,IL,Cook,Park Forest,28,20,8,0,2,1,0,0,0,1,3.6%,0.0%
 60419,IL,Cook,Dolton,27,26,1,0,4,1,0,0,0,0,3.7%,0.0%
-60466,IL,Cook,Park Forest,27,19,8,0,2,1,0,0,0,1,3.7%,0.0%
+60471,IL,Cook,Richton Park,18,13,5,0,2,1,0,0,0,0,5.6%,0.0%
 60449,IL,Will,Monee,17,14,2,1,1,1,0,0,0,0,5.9%,0.0%
-60471,IL,Cook,Richton Park,17,12,5,0,2,1,0,0,0,0,5.9%,0.0%
 60651,IL,Cook,Chicago,16,16,0,0,1,1,0,0,0,0,6.2%,0.0%
 60451,IL,Will,New Lenox,14,13,1,0,1,1,0,0,0,0,7.1%,0.0%
 60426,IL,Cook,Harvey,13,12,1,0,2,1,0,0,0,0,7.7%,0.0%
@@ -48,13 +49,13 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 60428,IL,Cook,Markham,10,9,1,0,2,1,0,0,0,0,10.0%,0.0%
 60153,IL,Cook,Maywood,9,7,2,0,2,1,0,0,0,0,11.1%,0.0%
 60452,IL,Cook,Oak Forest,9,9,0,0,2,1,0,0,0,0,11.1%,0.0%
+60621,IL,Cook,Chicago,9,9,0,0,1,1,0,0,0,0,11.1%,0.0%
 60633,IL,Cook,Chicago,9,9,0,0,1,1,0,0,0,0,11.1%,0.0%
+60441,IL,Will,Lockport,8,8,0,0,1,1,0,0,0,0,12.5%,0.0%
 60484,IL,Will,University Park,8,5,3,0,2,1,0,0,0,0,12.5%,0.0%
 60525,IL,Cook,La Grange,8,8,0,0,1,1,0,0,0,0,12.5%,0.0%
 60561,IL,DuPage,Darien,8,7,1,0,1,1,0,0,0,1,12.5%,0.0%
-60621,IL,Cook,Chicago,8,8,0,0,1,1,0,0,0,0,12.5%,0.0%
 60302,IL,Cook,Oak Park,7,7,0,0,1,1,0,0,0,0,14.3%,0.0%
-60441,IL,Will,Lockport,7,7,0,0,1,1,0,0,0,0,14.3%,0.0%
 60467,IL,Cook,Orland Park,7,7,0,0,1,1,0,0,0,0,14.3%,0.0%
 60487,IL,Cook,Tinley Park,7,7,0,0,1,1,0,0,0,0,14.3%,0.0%
 60612,IL,Cook,Chicago,7,7,0,0,2,1,0,0,0,0,14.3%,0.0%
@@ -89,40 +90,40 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 61531,IL,Fulton,Farmington,1,0,1,0,1,1,0,0,0,0,100.0%,0.0%
 60448,IL,Will,Mokena,12,11,1,0,2,0,0,0,0,0,0.0%,0.0%
 60430,IL,Cook,Homewood,11,6,3,2,1,0,0,0,0,0,0.0%,0.0%
-60652,IL,Cook,Chicago,10,10,0,0,0,0,0,0,0,0,0.0%,0.0%
+60652,IL,Cook,Chicago,11,11,0,0,0,0,0,0,0,0,0.0%,0.0%
 60439,IL,Cook,Lemont,8,8,0,0,0,0,0,0,0,0,0.0%,0.0%
 60462,IL,Cook,Orland Park,8,8,0,0,0,0,0,0,0,0,0.0%,0.0%
 60649,IL,Cook,Chicago,8,8,0,0,0,0,0,0,0,0,0.0%,0.0%
-60154,IL,Cook,Westchester,7,7,0,0,0,0,0,0,0,0,0.0%,0.0%
 60423,IL,Will,Frankfort,7,7,0,0,0,0,0,0,0,0,0.0%,0.0%
+60609,IL,Cook,Chicago,7,7,0,0,0,0,0,0,0,0,0.0%,0.0%
 60632,IL,Cook,Chicago,7,7,0,0,0,0,0,0,0,0,0.0%,0.0%
 60431,IL,Will,Joliet,6,6,0,0,0,0,0,0,0,0,0.0%,0.0%
 60804,IL,Cook,Cicero,6,5,1,0,0,0,0,0,0,0,0.0%,0.0%
+60457,IL,Cook,Hickory Hills,5,5,0,0,0,0,0,0,0,0,0.0%,0.0%
 60481,IL,Will,Wilmington,5,5,0,0,0,0,0,0,0,0,0.0%,0.0%
+60516,IL,DuPage,Downers Grove,5,5,0,0,0,0,0,0,0,0,0.0%,0.0%
 60559,IL,DuPage,Westmont,5,4,1,0,0,0,0,0,0,0,0.0%,0.0%
-60609,IL,Cook,Chicago,5,5,0,0,0,0,0,0,0,0,0.0%,0.0%
 60630,IL,Cook,Chicago,5,4,1,0,0,0,0,0,0,0,0.0%,0.0%
 60653,IL,Cook,Chicago,5,4,1,0,0,0,0,0,0,0,0.0%,0.0%
+60803,IL,Cook,Alsip,5,5,0,0,0,0,0,0,0,0,0.0%,0.0%
 60901,IL,Kankakee,Kankakee,5,5,0,0,0,0,0,0,0,0,0.0%,0.0%
 60415,IL,Cook,Chicago Ridge,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
-60457,IL,Cook,Hickory Hills,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
 60463,IL,Cook,Palos Heights,4,3,1,0,0,0,0,0,0,0,0.0%,0.0%
-60516,IL,DuPage,Downers Grove,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
 60523,IL,DuPage,Oak Brook,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
 60534,IL,Cook,Lyons,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
 60602,IL,Cook,Chicago,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
 60655,IL,Cook,Chicago,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
-60803,IL,Cook,Alsip,4,4,0,0,0,0,0,0,0,0,0.0%,0.0%
 61101,IL,Winnebago,Rockford,4,2,2,0,0,0,0,0,0,0,0.0%,0.0%
 60401,IL,Will,Beecher,3,3,0,0,0,0,0,0,0,0,0.0%,0.0%
 60465,IL,Cook,Palos Hills,3,3,0,0,0,0,0,0,0,0,0.0%,0.0%
 60490,IL,Will,Bolingbrook,3,2,1,0,0,0,0,0,0,0,0.0%,0.0%
 60624,IL,Cook,Chicago,3,3,0,0,0,0,0,0,0,0,0.0%,0.0%
 60626,IL,Cook,Chicago,3,1,1,1,0,0,0,0,0,0,0.0%,0.0%
+60631,IL,Cook,Chicago,3,3,0,0,0,0,0,0,0,0,0.0%,0.0%
 60641,IL,Cook,Chicago,3,3,0,0,0,0,0,0,0,0,0.0%,0.0%
 60915,IL,Kankakee,Bradley,3,2,1,0,0,0,0,0,0,0,0.0%,0.0%
 60964,IL,Kankakee,Saint Anne,3,2,1,0,0,0,0,0,0,0,0.0%,0.0%
-46140,IN,Hancock,Spring Lake,2,0,2,0,0,0,0,0,0,0,0.0%,0.0%
+46140,IN,Hancock,Greenfield,2,0,2,0,0,0,0,0,0,0,0.0%,0.0%
 46201,IN,Marion,Indianapolis,2,0,2,0,0,0,0,0,0,0,0.0%,0.0%
 46222,IN,Marion,Indianapolis,2,0,2,0,0,0,0,0,0,0,0.0%,0.0%
 46319,IN,Lake,Griffith,2,0,2,0,0,0,0,0,0,0,0.0%,0.0%
@@ -131,7 +132,7 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 47834,IN,Clay,Brazil,2,0,2,0,0,0,0,0,0,0,0.0%,0.0%
 60004,IL,Cook,Arlington Heights,2,1,1,0,0,0,0,0,0,0,0.0%,0.0%
 60031,IL,Lake,Gurnee,2,1,0,1,0,0,0,0,0,0,0.0%,0.0%
-60051,IL,McHenry,McHenry,2,1,1,0,0,0,0,0,0,0,0.0%,0.0%
+60051,IL,McHenry,Johnsburg,2,1,1,0,0,0,0,0,0,0,0.0%,0.0%
 60172,IL,DuPage,Roselle,2,2,0,0,0,0,0,0,0,0,0.0%,0.0%
 60191,IL,DuPage,Wood Dale,2,2,0,0,0,0,0,0,0,0,0.0%,0.0%
 60305,IL,Cook,River Forest,2,2,0,0,0,0,0,0,0,0,0.0%,0.0%
@@ -145,7 +146,6 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 60611,IL,Cook,Chicago,2,2,0,0,0,0,0,0,0,0,0.0%,0.0%
 60614,IL,Cook,Chicago,2,2,0,0,0,0,0,0,0,0,0.0%,0.0%
 60625,IL,Cook,Chicago,2,1,1,0,0,0,0,0,0,0,0.0%,0.0%
-60631,IL,Cook,Chicago,2,2,0,0,0,0,0,0,0,0,0.0%,0.0%
 60707,IL,Cook,Elmwood Park,2,2,0,0,0,0,0,0,0,0,0.0%,0.0%
 61102,IL,Winnebago,Rockford,2,0,2,0,0,0,0,0,0,0,0.0%,0.0%
 61109,IL,Winnebago,Rockford,2,1,1,0,0,0,0,0,0,0,0.0%,0.0%
@@ -165,12 +165,12 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 46228,IN,Marion,Indianapolis,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46236,IN,Marion,Indianapolis,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46307,IN,Lake,Winfield,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
-46310,IN,Jasper,DeMotte,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
+46310,IN,Jasper,De Motte,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 46312,IN,Lake,East Chicago,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46321,IN,Lake,Munster,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46322,IN,Lake,Highland,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46323,IN,Lake,Hammond,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
-46350,IN,LaPorte,LaPorte,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
+46350,IN,LaPorte,La Porte,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46375,IN,Lake,Schererville,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46394,IN,Lake,Whiting,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46403,IN,Lake,Gary,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
@@ -179,7 +179,7 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 46614,IN,St. Joseph,South Bend,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 46628,IN,St. Joseph,South Bend,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46725,IN,Whitley,Columbia City,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
-46738,IN,De Kalb,Garrett,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
+46738,IN,DeKalb,Garrett,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46750,IN,Huntington,Huntington,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46755,IN,Noble,Kendallville,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 46815,IN,Allen,Fort Wayne,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
@@ -225,7 +225,7 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 60093,IL,Cook,Northfield,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 60104,IL,Cook,Bellwood,1,1,0,0,1,0,0,0,0,1,0.0%,0.0%
 60107,IL,Cook,Streamwood,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
-60115,IL,DeKalb,DeKalb,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
+60115,IL,DeKalb,Dekalb,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 60120,IL,Kane,Elgin,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 60123,IL,Kane,Elgin,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 60135,IL,DeKalb,Genoa,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
@@ -247,7 +247,7 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 60543,IL,Kendall,Oswego,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 60565,IL,DuPage,Naperville,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 60616,IL,Cook,Chicago,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
-60634,IL,Cook,"Chicago, Illinois",1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
+60634,IL,Cook,Chicago  Illinois,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 60638,IL,Cook,Chicago,1,1,0,0,1,0,0,0,0,0,0.0%,0.0%
 60645,IL,Cook,Chicago,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 60654,IL,Cook,Chicago,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
@@ -273,7 +273,7 @@ zip,state,county,city,leads,home_150_leads,home_leads,after_hours_leads,in_statu
 61554,IL,Tazewell,North Pekin,1,0,0,1,0,0,0,0,0,0,0.0%,0.0%
 61604,IL,Peoria,Peoria,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
 61615,IL,Peoria,Peoria,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
-61728,IL,Mclean,Colfax,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
+61728,IL,McLean,Colfax,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 61764,IL,Livingston,Pontiac,1,1,0,0,0,0,0,0,0,0,0.0%,0.0%
 61820,IL,Champaign,Champaign,1,0,0,1,0,0,0,0,0,0,0.0%,0.0%
 61834,IL,Vermilion,Danville,1,0,1,0,0,0,0,0,0,0,0.0%,0.0%
